@@ -1,0 +1,10 @@
+# requirements.txt
+pandas
+numpy
+scikit-learn
+streamlit
+matplotlib
+seaborn
+pydeck==0.8.0
+folium
+streamlit-folium
